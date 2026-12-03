@@ -1,0 +1,521 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fbf8f3;
+    color: #23303a;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NAVBAR (sits on top of the hero image) */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #ffc46b;
+}
+
+.login-btn {
+    color: white;
+    border: 1px solid white;
+    padding: 9px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.login-btn:hover {
+    background-color: white;
+    color: #23303a;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 160px;
+    background-color: #3a2a24;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.55)), url("images/hero-sunrise.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-small {
+    color: #ffc46b;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 64px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    color: #f0e8e0;
+    font-size: 18px;
+    max-width: 520px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.search-box {
+    position: absolute;
+    bottom: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 950px;
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    text-align: left;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.field {
+    flex: 1;
+}
+
+.field label {
+    display: block;
+    font-size: 12px;
+    color: #7a8790;
+    margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0dcd5;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.search-box button {
+    background-color: #e8743b;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #cf5f28;
+}
+
+/* COMMON SECTION */
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 20px 40px;
+}
+
+#trips {
+    padding-top: 130px;
+}
+
+.label {
+    color: #e8743b;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.label.light {
+    color: #ffc46b;
+}
+
+.heading {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+/* TRIPS */
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trip-card {
+    position: relative;
+    height: 380px;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #2b3a42;
+}
+
+.trip-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.5s;
+}
+
+.trip-card:hover img {
+    transform: scale(1.1);
+}
+
+.trip-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 55%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.trip-price {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    background-color: white;
+    color: #23303a;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.trip-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+    color: white;
+}
+
+.trip-text h3 {
+    font-size: 26px;
+}
+
+.trip-text p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-top: 4px;
+}
+
+/* GALLERY (mosaic) */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 220px;
+    gap: 15px;
+}
+
+.g-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #2b3a42;
+}
+
+.g-item.big {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.g-item.wide {
+    grid-column: span 2;
+}
+
+.g-item img {
+    transition: transform 0.5s;
+}
+
+.g-item:hover img {
+    transform: scale(1.08);
+}
+
+.g-item span {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* MOOD */
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mood-card {
+    position: relative;
+    height: 300px;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #2b3a42;
+}
+
+.mood-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.5s;
+}
+
+.mood-card:hover img {
+    transform: scale(1.1);
+}
+
+.mood-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.75));
+}
+
+.mood-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+    color: white;
+}
+
+.mood-text h3 {
+    font-size: 24px;
+}
+
+.mood-text p {
+    font-size: 13px;
+    opacity: 0.85;
+    margin-top: 4px;
+}
+
+/* BANNER */
+.banner {
+    margin: 70px 0 20px;
+    padding: 110px 6%;
+    background-color: #2b3a42;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/sunrise-1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    color: white;
+}
+
+.banner-text {
+    max-width: 650px;
+    margin: auto;
+}
+
+.banner h2 {
+    font-size: 40px;
+    margin: 10px 0 15px;
+}
+
+.banner p {
+    line-height: 1.6;
+}
+
+.banner-btn {
+    display: inline-block;
+    margin-top: 28px;
+    background-color: #e8743b;
+    color: white;
+    padding: 14px 34px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+.banner-btn:hover {
+    background-color: #cf5f28;
+}
+
+/* WHY US */
+.why-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.why-box {
+    background-color: white;
+    padding: 32px 28px;
+    border-radius: 12px;
+    border-top: 4px solid #e8743b;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.why-box h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.why-box p {
+    color: #66737c;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1d2a31;
+    color: #b4c0c7;
+    margin-top: 90px;
+    padding: 55px 6% 25px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.footer-row {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer h4 {
+    color: white;
+    margin-bottom: 6px;
+}
+
+.copy {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #33444d;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    .trip-grid,
+    .mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding-bottom: 330px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+        bottom: -300px;
+    }
+
+    #trips {
+        padding-top: 340px;
+    }
+
+    .trip-grid,
+    .mood-grid,
+    .why-row {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 240px;
+    }
+
+    .g-item.big,
+    .g-item.wide {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .banner {
+        background-attachment: scroll;
+        padding: 80px 6%;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+}

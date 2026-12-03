@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly - Discover Places Worth Travelling For</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#top" class="brand">Wanderly</a>
+        <ul class="nav-links">
+            <li><a href="#trips">Trips</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#mood">By Mood</a></li>
+            <li><a href="#why">Why Us</a></li>
+        </ul>
+        <a href="#" class="login-btn">Login</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+        <div class="hero-text">
+            <p class="hero-small">FLIGHTS &bull; STAYS &bull; HOLIDAY PACKAGES</p>
+            <h1>Chase sunrises.<br>Find your waterfall.</h1>
+            <p class="hero-desc">Trips to the most beautiful corners of India, planned and booked in one place.</p>
+        </div>
+
+        <form class="search-box" action="#">
+            <div class="field">
+                <label for="from">From</label>
+                <input type="text" id="from" placeholder="Delhi">
+            </div>
+            <div class="field">
+                <label for="to">To</label>
+                <input type="text" id="to" placeholder="Manali">
+            </div>
+            <div class="field">
+                <label for="date">Date</label>
+                <input type="date" id="date">
+            </div>
+            <div class="field">
+                <label for="people">Travellers</label>
+                <select id="people">
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4+ People</option>
+                </select>
+            </div>
+            <button type="submit">Search Trips</button>
+        </form>
+    </section>
+
+    <!-- POPULAR TRIPS -->
+    <section class="section" id="trips">
+        <p class="label">POPULAR RIGHT NOW</p>
+        <h2 class="heading">Trips everyone is booking</h2>
+
+        <div class="trip-grid">
+
+            <a href="#" class="trip-card">
+                <img src="images/snow.jpg" alt="Snow covered mountains in Manali">
+                <span class="trip-price">From ₹9,999</span>
+                <div class="trip-text">
+                    <h3>Manali</h3>
+                    <p>3 Nights / 4 Days</p>
+                </div>
+            </a>
+
+            <a href="#" class="trip-card">
+                <img src="images/beach.jpg" alt="Sunset at a beach in Goa">
+                <span class="trip-price">From ₹12,499</span>
+                <div class="trip-text">
+                    <h3>Goa</h3>
+                    <p>4 Nights / 5 Days</p>
+                </div>
+            </a>
+
+            <a href="#" class="trip-card">
+                <img src="images/backwaters.jpg" alt="Houseboat in Kerala backwaters">
+                <span class="trip-price">From ₹15,999</span>
+                <div class="trip-text">
+                    <h3>Kerala</h3>
+                    <p>5 Nights / 6 Days</p>
+                </div>
+            </a>
+
+            <a href="#" class="trip-card">
+                <img src="images/waterfall-1.jpg" alt="Waterfall in Meghalaya jungle">
+                <span class="trip-price">From ₹18,499</span>
+                <div class="trip-text">
+                    <h3>Meghalaya</h3>
+                    <p>5 Nights / 6 Days</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+        <p class="label">MOMENTS FROM OUR TRAVELLERS</p>
+        <h2 class="heading">Places that stay with you</h2>
+
+        <div class="gallery">
+            <div class="g-item big">
+                <img src="images/waterfall-2.jpg" alt="Large waterfall falling into a pool">
+                <span>Waterfalls</span>
+            </div>
+            <div class="g-item">
+                <img src="images/sunrise-1.jpg" alt="Golden sunrise sky">
+                <span>Sunrise</span>
+            </div>
+            <div class="g-item">
+                <img src="images/mountains-1.jpg" alt="Mountain peaks above the clouds">
+                <span>Mountains</span>
+            </div>
+            <div class="g-item">
+                <img src="images/sunrise-2.jpg" alt="Sunrise over a temple and river">
+                <span>Morning rituals</span>
+            </div>
+            <div class="g-item">
+                <img src="images/tea-hills.jpg" alt="Green tea gardens on rolling hills">
+                <span>Tea hills</span>
+            </div>
+            <div class="g-item wide">
+                <img src="images/mountains-2.jpg" alt="Trekkers walking on a mountain trail">
+                <span>Trekking trails</span>
+            </div>
+            <div class="g-item wide">
+                <img src="images/desert.jpg" alt="Sand dunes in the Thar desert at sunset">
+                <span>Desert dunes</span>
+            </div>
+        </div>
+    </section>
+    <!-- TRAVEL BY MOOD -->
+    <section class="section" id="mood">
+        <p class="label">NOT SURE WHERE TO GO?</p>
+        <h2 class="heading">Travel by mood</h2>
+
+        <div class="mood-grid">
+            <a href="#" class="mood-card">
+                <img src="images/lake.jpg" alt="Calm lake surrounded by mountains">
+                <div class="mood-text">
+                    <h3>Chill</h3>
+                    <p>Lakes, resorts, slow days</p>
+                </div>
+            </a>
+
+            <a href="#" class="mood-card">
+                <img src="images/mountains-2.jpg" alt="Mountain trekking trail">
+                <div class="mood-text">
+                    <h3>Adventure</h3>
+                    <p>Treks, camps, rafting</p>
+                </div>
+            </a>
+
+            <a href="#" class="mood-card">
+                <img src="images/sunrise-2.jpg" alt="Sunrise at a riverside temple">
+                <div class="mood-text">
+                    <h3>Spiritual</h3>
+                    <p>Temples, ghats, quiet towns</p>
+                </div>
+            </a>
+
+            <a href="#" class="mood-card">
+                <img src="images/forest.jpg" alt="Misty green forest">
+                <div class="mood-text">
+                    <h3>Nature</h3>
+                    <p>Forests, valleys, waterfalls</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- BANNER -->
+    <section class="banner">
+        <div class="banner-text">
+            <p class="label light">LIMITED OFFER</p>
+            <h2>Book a sunrise trip and get 15% off</h2>
+            <p>Valid on all mountain and beach packages until the end of the month.</p>
+            <a href="#trips" class="banner-btn">See Trips</a>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section" id="why">
+        <p class="label">WHY WANDERLY</p>
+        <h2 class="heading">Travel without the stress</h2>
+
+        <div class="why-row">
+            <div class="why-box">
+                <h3>No hidden fees</h3>
+                <p>The price you see is the price you pay. Taxes included.</p>
+            </div>
+            <div class="why-box">
+                <h3>Free cancellation</h3>
+                <p>Change of plans? Cancel up to 48 hours before departure.</p>
+            </div>
+            <div class="why-box">
+                <h3>24/7 support</h3>
+                <p>Real people to help you, even in the middle of the night.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-row">
+            <div>
+                <p class="brand">Wanderly</p>
+                <p>Made for people who love to pack a bag and go.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <p>Trips</p>
+                <p>Gallery</p>
+                <p>Travel by mood</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>hello@wanderly.in</p>
+                <p>+91 98765 43210</p>
+            </div>
+        </div>
+        <p class="copy">© 2026 Wanderly Travels. All rights reserved. Photos from Unsplash.</p>
+    </footer>
+
+</body>
+
+</html>
